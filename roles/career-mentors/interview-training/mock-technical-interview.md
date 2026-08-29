@@ -26,7 +26,7 @@ As an Interview Trainer, you will bring your real-world experience into the proc
 
 ## Let's get started
 
-1. Check with HYF Staff about the tech challenge that should be used. If you are working individually with a specific trainee, you can also pick your own challenge. We suggest [www.codementor.io](https://www.codementor.io) for inspiration.
+1. Check with HYF Staff about the tech challenge that should be used. If you are working individually with a specific trainee, you can also pick your own challenge. We suggest [www.codementor.io](https://www.codementor.io) for inspiration. For frontend-focused interviews, this [frontend machine-coding practice set](https://frontendatlas.com/machine-coding) provides timed UI prompts and an evaluation rubric covering async state, forms, tables, keyboard behavior, accessibility, and edge cases.
 2. Send the challenge over to trainees via Slack or email and make a fixed plan on when to have the interview day and then prep the trainees with the following instruction:
 
 {% hint style="info" %}
